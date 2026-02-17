@@ -56,7 +56,7 @@ body {
     opacity 260ms ease;
 }
 .movie-card:hover {
-  transform: scale(1.05);
+  transform: scale(1.02);
 }
 .movies-grid::-webkit-scrollbar {
   display: none; /* Chrome, Safari */

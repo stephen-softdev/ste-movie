@@ -125,7 +125,7 @@ export const App = () => {
                     />
                     <div className="card-badge">
                       <span className="rating">
-                        {m.vote_average?.toFixed(1) || "-"}
+                        ⭐{m.vote_average?.toFixed(1) || "-"}
                       </span>
                     </div>
                     <div className="card-overlay">
